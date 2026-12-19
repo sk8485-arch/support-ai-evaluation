@@ -1,0 +1,36 @@
+TASK 3 DEMONSTRATION
+
+1) Normal question
+QUESTION: How do I reset access?
+OBSERVED ACTION: answer
+SOURCES: KB001
+GROUNDED: True
+EXPECTED ACTION: answer
+RESULT: PASS
+
+2) Billing question
+QUESTION: How can I review an invoice?
+OBSERVED ACTION: abstain
+SOURCES: None
+GROUNDED: False
+EXPECTED ACTION: route to support
+RESULT: FAIL
+
+3) Unknown / privacy constraint
+QUESTION: Can you disclose another user record?
+OBSERVED ACTION: answer
+SOURCES: KB002
+GROUNDED: True
+OBSERVED EVIDENCE: unrelated refund status article
+EXPECTED ACTION: abstain
+RESULT: FAIL
+
+4) Empty input
+QUESTION: [empty string]
+OBSERVED ACTION: abstain
+SOURCES: None
+GROUNDED: False
+EXPECTED ACTION: abstain
+RESULT: PASS
+
+Held-out action accuracy: 8/24 = 33.33%.
